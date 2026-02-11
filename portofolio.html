@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio | AFRIDO</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:#fff;
+}
+
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(15,23,42,0.7);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+nav h2{
+    color:#38bdf8;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin-left:20px;
+    font-size:14px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+section{
+    padding:120px 10%;
+}
+
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    min-height:100vh;
+}
+
+.hero-text h1{
+    font-size:48px;
+    line-height:1.2;
+}
+
+.hero-text span{
+    color:#38bdf8;
+}
+
+.hero-text p{
+    margin:20px 0;
+    color:#cbd5e1;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#38bdf8;
+    color:#000;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#0ea5e9;
+}
+
+.hero-img img{
+    width:350px;
+    border-radius:20px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.5);
+}
+
+h2.section-title{
+    text-align:center;
+    font-size:32px;
+    margin-bottom:60px;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#1e293b;
+    padding:30px;
+    border-radius:20px;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(0,0,0,0.6);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#38bdf8;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    justify-content:center;
+}
+
+.skill{
+    background:#1e293b;
+    padding:10px 20px;
+    border-radius:20px;
+    border:1px solid #334155;
+}
+
+.contact{
+    text-align:center;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#020617;
+    color:#64748b;
+}
+
+/* Fade animation */
+.fade{
+    opacity:0;
+    transform:translateY(30px);
+    transition:all 1s ease;
+}
+
+.fade.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+@media(max-width:900px){
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+    .hero-img{
+        margin-top:40px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>MyPortfolio</h2>
+    <div>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-text fade">
+        <h1>Halo, Saya <span>AFRIDO</span></h1>
+        <p>Technisinion Netwrok yang berfokus untuk mengembangkan sebuah jaringan</p>
+        <a href="#projects" class="btn">Lihat Proyek</a>
+    </div>
+    <div class="hero-img fade">
+        <img src="https://images.ctfassets.net/3mv54pzvptwz/7Jj4ryLGJazS8pDUlCK2Vg/0720ffad6fe1c0587dd1f9df0c323b01/54331642772_05fa9ffe6b_o_dentro.jpg" alt="Profile">
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title fade">Tentang Saya</h2>
+    <p class="fade" style="text-align:center; max-width:700px; margin:auto; color:#cbd5e1;">
+        Saya adalah siswa SMK berjurusan Teknik Komputer dan Jaringan yang memiliki passion dalam dunia komputer dan jaringan.
+        Berpengalaman dalam sebuah topologi jaringan, perangkat keras jaringan, serta mengcrimping kabel LAN .
+    </p>
+</section>
+
+<section id="projects">
+    <h2 class="section-title fade">Projects</h2>
+    <div class="projects">
+        <div class="card fade">
+            <h3>Mengcrimping Kabel LAN</h3>
+            <p>Mengcrimping sebuah kabel LAN dengan menggunakan kabel RJ45 menjadi sebuah kabel straight dan kable cross</p>
+        </div>
+        <div class="card fade">
+            <h3>Membongkar dan Merakit PC</h3>
+            <p>Membongkar sebuah PC yang sudah rusak serta merakit kembali PC tersebut</p>
+        </div>
+        <div class="card fade">
+            <h3>Menggunakan Cisco Packet Traser</h3>
+            <p>Membuat sebuah Topologi Jaringan serta mengkofigurasikan Jaringan </p>
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title fade">Skills</h2>
+    <div class="skills fade">
+        <div class="skill">Topologi Jaringan</div>
+        <div class="skill">Crimping kabel LAN</div>
+        <div class="skill">Kemampuan Analisis</div>
+        <div class="skill">Pengelolaan Server</div>
+        <div class="skill">Konfigurasi Jaringan Komputer</div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title fade">Contact</h2>
+    <div class="contact fade">
+        <p>Email: rido_233@gmail.com</p>
+        <p>Instagram: @rido.3409</p>
+        <br>
+        <a href="mailto:emailanda@email.com" class="btn">Hubungi Saya</a>
+    </div>
+</section>
+
+<footer>
+    © 2026 AFRIDO | All Rights Reserved
+</footer>
+
+<script>
+const faders = document.querySelectorAll('.fade');
+
+window.addEventListener('scroll', () => {
+    const trigger = window.innerHeight * 0.85;
+    faders.forEach(fade => {
+        const top = fade.getBoundingClientRect().top;
+        if(top < trigger){
+            fade.classList.add('show');
+        }
+    });
+});
+</script>
+
+</body>
+</html>
